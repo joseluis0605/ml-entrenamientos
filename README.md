@@ -2,12 +2,12 @@
 
 # 🧪 ML Entrenamientos
 
-**Mis entrenamientos de Machine Learning, hechos por mi cuenta y por hobby**
+**Miniproyectos de Machine Learning: clustering, clasificación y NLP**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-Empezando-lightgrey?style=flat-square)
+![Proyectos](https://img.shields.io/badge/Proyectos-4-blue?style=flat-square)
 ![Licencia](https://img.shields.io/badge/Licencia-MIT-green?style=flat-square)
 
 </div>
@@ -16,52 +16,48 @@
 
 ## 📌 Sobre este repositorio
 
-Además de lo que hago en el máster, me gusta practicar Machine Learning **por mi cuenta, como hobby**. Aquí iré subiendo los entrenamientos que hago con distintos datasets: escojo un dataset que me parece interesante, lo exploro, lo preparo, entreno varios modelos y comparo los resultados.
+Colección de **miniproyectos de Machine Learning** desarrollados por mí con distintos datasets. En cada uno exploro los datos, los preparo, entreno varios modelos y comparo los resultados.
+
+Es un repositorio que mantengo **por hobby**: iré subiendo nuevos entrenamientos a medida que los haga.
 
 El objetivo es seguir aprendiendo, probar técnicas nuevas y dejar documentado lo que funciona y lo que no.
 
-> 🚧 **Ahora mismo el repositorio solo tiene la estructura y la plantilla.** Los primeros entrenamientos llegarán pronto.
+---
+
+## 📊 Proyectos
+
+| # | Proyecto | Tipo | Dataset | Modelos | Resultado |
+|---|---|---|---|---|---|
+| 01 | [**Segmentación de clientes**](01-segmentacion-clientes) | Clustering | Clientes de una compañía financiera | K-Means, jerárquico, PCA | 5 segmentos (codo + Silhouette) |
+| 02 | [**Detección de spam**](02-deteccion-spam) | Clasificación | Spambase (UCI) | Regresión logística, Naive Bayes, Gradient Boosting | Comparativa, sobreajuste y sesgos |
+| 03 | [**Iris: comparativa de clustering**](03-iris-clustering) | Clustering | Iris | K-Means, DBSCAN, jerárquico, GMM + PCA, KPCA | Comparativa con Silhouette y ARI |
+| 04 | [**IMDB: análisis de sentimiento**](04-imdb-sentimiento) | NLP · Clasificación | IMDB 50K Reviews | Regresión logística, Random Forest | **F1 = 86,6 %** |
+
+Cada proyecto tiene su propio README con el objetivo, el proceso, los resultados y cómo ejecutarlo.
 
 ---
 
-## 📂 Qué hay ahora
+## 🗂️ Cómo se organiza
 
-| Elemento | Para qué sirve |
-|---|---|
-| [`_plantilla/`](_plantilla) | Plantilla de README que copio al empezar cada entrenamiento: objetivo, dataset, EDA, preprocesado, modelos, resultados y conclusiones |
-| [`.gitignore`](.gitignore) | Evita subir datasets, modelos entrenados (`.pkl`, `.pt`, `.h5`…) y archivos del IDE |
-| [`LICENSE`](LICENSE) | Licencia MIT |
-
----
-
-## 📊 Entrenamientos
-
-| # | Dataset | Problema | Modelos | Mejor resultado |
-|---|---|---|---|---|
-| — | *Próximamente* | | | |
-
----
-
-## 🗂️ Cómo se organiza cada entrenamiento
-
-Cada entrenamiento va en su propia carpeta numerada:
+Cada proyecto va en su propia carpeta numerada:
 
 ```
 ml-entrenamientos/
-├── _plantilla/
-├── 01-<dataset>/
-│   ├── README.md          # Objetivo, dataset, resultados y conclusiones
-│   ├── notebooks/         # EDA y entrenamiento
-│   ├── src/               # Código reutilizable (opcional)
-│   └── resultados/        # Métricas y gráficas
-└── 02-<dataset>/
+├── _plantilla/                    # Plantilla de README para nuevos proyectos
+├── 01-segmentacion-clientes/
+│   ├── README.md                  # Objetivo, datos, proceso y resultados
+│   ├── segmentacion_clientes.ipynb
+│   └── data/                      # Datos (no se suben)
+├── 02-deteccion-spam/
+├── 03-iris-clustering/
+└── 04-imdb-sentimiento/
 ```
 
 Los datasets **no se suben** al repositorio. En el README de cada entrenamiento indico de dónde descargarlos.
 
 **Para empezar uno nuevo:**
 ```bash
-cp -r _plantilla 01-nombre-dataset
+cp -r _plantilla 05-nombre-proyecto
 ```
 
 ---
