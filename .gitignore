@@ -1,0 +1,20 @@
+# Datos (no se versionan)
+data/
+datasets/
+*.csv
+*.parquet
+*.zip
+
+# Modelos entrenados
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Python / IDE
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.idea/
+.vscode/
+.DS_Store
