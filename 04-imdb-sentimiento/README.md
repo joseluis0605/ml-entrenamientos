@@ -5,7 +5,7 @@ Clasificar reseñas de películas como **positivas** o **negativas** a partir de
 
 ## 📦 Dataset
 - **IMDB Dataset of 50K Movie Reviews** ([Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)), con reseñas etiquetadas como positivas o negativas
-- Se usa una muestra de **5.000 reseñas** perfectamente balanceada (2.500 y 2.500)
+- Clases perfectamente balanceadas: el mismo número de reseñas positivas que negativas
 - **No se incluye en el repositorio.** Descárgalo y guárdalo como `data/50K_movie.csv`
 
 ## ⚙️ Proceso
