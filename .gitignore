@@ -1,8 +1,8 @@
 # Datos (no se versionan)
 data/
 datasets/
-*.csv
-*.parquet
+#*.csv
+#*.parquet
 *.zip
 
 # Modelos entrenados
