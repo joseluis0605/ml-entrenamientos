@@ -1,9 +1,9 @@
 # Datos (no se versionan)
-data/
-datasets/
+#data/
+#datasets/
 #*.csv
 #*.parquet
-*.zip
+#*.zip
 
 # Modelos entrenados
 *.pkl
